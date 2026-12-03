@@ -19,7 +19,7 @@
  * Lives are never subtracted here: the balance shown is always the server's (lives.count, or consume's remaining).
  * The board of a running attempt (with its play token) is kept in sessionStorage, so a reload in the same tab
  * resumes it without a free restart, as their demo did; closing the game ends it (the token stays only in this tab).
- * Their files are unchanged; the build switches their enterprise-config.js adapterMode to 'host'.
+ * Their files are unchanged: the build ships their GameBull copy (delivery/gamebull/, adapterMode 'host' as delivered).
  */
 (function(){
   const ENV = window.STANCE_GB || {};
